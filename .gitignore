@@ -1,0 +1,65 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+!.env*.example
+
+# Node
+node_modules/
+client/node_modules/
+server/node_modules/
+client/dist/
+client/dist-ssr/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.python-version
+.venv/
+venv/
+env/
+CHATBOT/venv/
+.pytest_cache/
+.mypy_cache/
+
+# Runtime / generated app files
+server/uploads/
+CHATBOT/frontend/static/uploads/
+
+# ML / training artifacts you usually do not want in GitHub
+CHATBOT/backend/dataset/
+
+# Optional local helper outputs
+run.err
+run.log
+chatbot.err
+chatbot.log
+chatbot311.err
+chatbot311.log
+client.err
+client.log
+server.err
+server.log

@@ -1,0 +1,15 @@
+{
+  "name": "smart-agro-system",
+  "version": "1.0.0",
+  "description": "Smart Agro System - Root Workspace",
+"scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\" \"npm run chatbot\"",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "chatbot": "cd CHATBOT/backend && python app.py",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+},
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
